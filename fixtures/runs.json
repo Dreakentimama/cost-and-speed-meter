@@ -1,0 +1,44 @@
+[
+ {
+  "model": "small-model",
+  "input_tokens": 500,
+  "output_tokens": 100,
+  "seconds": 0.8,
+  "passed": true
+ },
+ {
+  "model": "small-model",
+  "input_tokens": 700,
+  "output_tokens": 150,
+  "seconds": 1.1,
+  "passed": false
+ },
+ {
+  "model": "small-model",
+  "input_tokens": 600,
+  "output_tokens": 120,
+  "seconds": 0.9,
+  "passed": true
+ },
+ {
+  "model": "large-model",
+  "input_tokens": 500,
+  "output_tokens": 200,
+  "seconds": 2.4,
+  "passed": true
+ },
+ {
+  "model": "large-model",
+  "input_tokens": 700,
+  "output_tokens": 300,
+  "seconds": 3.1,
+  "passed": true
+ },
+ {
+  "model": "large-model",
+  "input_tokens": 600,
+  "output_tokens": 250,
+  "seconds": 2.7,
+  "passed": true
+ }
+]
